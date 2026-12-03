@@ -1,6 +1,6 @@
 cask "kuali" do
-  version "0.1.17"
-  sha256 "38559c9efd37f7cdb51aa5e47070b91b3e9cf313506984e31ecc10158d98f1d2"
+  version "0.1.19"
+  sha256 "d71a720bc60104134fa359128584b4d6e1fdb7ba8edab057dcc457313a161e0d"
 
   url "https://github.com/igarrux/kuali/releases/download/v#{version}/Kuali_#{version}_aarch64.dmg",
       verified: "github.com/igarrux/kuali/"
